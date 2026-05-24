@@ -36,7 +36,6 @@ export default function Dashboard() {
     }
   };
 
-  // Підрахунок простої статистики
   const totalWorkouts = logs.length;
   const totalMinutes = logs.reduce((sum, log) => sum + (log.duration_minutes || 0), 0);
 
@@ -46,7 +45,7 @@ export default function Dashboard() {
     <div>
       <h1 className="text-3xl font-bold mb-8 text-gray-800">Мій Дашборд</h1>
       
-      {/* Секція статистики */}
+      {}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
         <div className="bg-white p-6 rounded-lg shadow-sm border border-blue-100 border-l-4 border-l-blue-500">
           <h3 className="text-gray-500 text-sm font-medium uppercase tracking-wider mb-1">Виконано тренувань</h3>
@@ -58,7 +57,7 @@ export default function Dashboard() {
         </div>
       </div>
 
-      {/* Секція історії */}
+      {}
       <h2 className="text-2xl font-bold mb-4 text-gray-800">Історія активності</h2>
       
       {logs.length === 0 ? (

@@ -52,10 +52,10 @@ export default function ActiveWorkout() {
 
   return (
     <div className="flex flex-col items-center justify-center min-h-[75vh] px-4">
-      {/* Скляна картка з м'якою тінню (Soft UI) */}
+      {}
       <div className="w-full max-w-md bg-white/60 backdrop-blur-xl border border-white rounded-[2.5rem] p-8 shadow-[0_20px_50px_rgba(15,23,42,0.05)] relative overflow-hidden">
         
-        {/* М'яка лінія прогресу */}
+        {}
         <div className="absolute top-0 left-0 h-1.5 bg-slate-100 w-full">
           <div 
             className="h-full bg-blue-400 transition-all duration-1000 ease-linear shadow-[0_0_10px_rgba(96,165,250,0.5)]" 
@@ -71,7 +71,7 @@ export default function ActiveWorkout() {
           <p className="text-slate-500 font-medium">{workout.description}</p>
         </div>
 
-        {/* Таймер з втиснутим неоморфним ефектом */}
+        {}
         <div className="flex justify-center items-center my-10">
           <div className="bg-slate-50/50 border-2 border-white rounded-[2rem] p-8 shadow-[inset_0_4px_10px_rgba(0,0,0,0.05)] w-full text-center">
             <div className="text-7xl font-black text-slate-700 tabular-nums tracking-tighter">

@@ -15,7 +15,6 @@ export default function WorkoutCatalog() {
       });
   }, []);
 
-  // Виправлена функція без зайвих слешів
   const handleDelete = async (id, title) => {
     if (!window.confirm(`Точно видалити тренування "${title}"? Це також видалить його з історії.`)) return;
 
@@ -71,7 +70,7 @@ export default function WorkoutCatalog() {
                 <span className="text-lg font-bold text-slate-700">{workout.duration_minutes} <span className="text-sm text-slate-400 font-normal">хв</span></span>
               </div>
               
-              {/* Виправлений роут без зайвих слешів */}
+              {}
               <button 
                 onClick={() => navigate(`/workout/${workout.id}`)}
                 className="bg-white border border-white shadow-[0_4px_15px_rgba(0,0,0,0.05)] text-blue-600 font-black px-6 py-3 rounded-2xl hover:scale-105 active:scale-95 transition-transform"

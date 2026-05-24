@@ -7,7 +7,6 @@ import ActiveWorkout from './pages/ActiveWorkout';
 
 function App() {
   return (
-    // Дуже ніжний світлий фон для контрасту зі скляними елементами
     <div className="min-h-screen bg-gradient-to-br from-slate-100 via-blue-50 to-slate-100 text-slate-800 font-sans selection:bg-blue-200">
       <Navbar />
       
