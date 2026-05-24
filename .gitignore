@@ -1,0 +1,20 @@
+# Залежності
+node_modules/
+/client/node_modules
+/server/node_modules
+
+# Збірки
+/client/dist
+/client/build
+
+# База даних (краще не пушити її, сервер сам створить нову з seed-даними)
+*.db
+*.sqlite
+
+# Системні файли
+.DS_Store
+Thumbs.db
+
+# Локальні змінні середовища
+.env
+.env.local
